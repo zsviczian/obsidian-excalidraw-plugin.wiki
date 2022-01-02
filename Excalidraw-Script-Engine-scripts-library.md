@@ -12,34 +12,34 @@ Open the script you are interested in and save it to your Obsidian Vault includi
 
 
 # List of available scripts
-[Box Selected Elements](#Box Selected Elements)
-[Bullet Point](#Bullet Point)
-[Connect elements](#Connect elements)
-[Convert text to link with folder and alias](#Convert text to link with folder and alias)
-[@zsviczian](https://github.com/zsviczian)|
-[Create new markdown file and embed into active drawing](#Create new markdown file and embed into active drawing)
-[Darken background color](#Darken background color)
+[Box Selected Elements](#Box-Selected-Elements)
+[Bullet Point](#Bullet-Point)
+[Connect elements](#Connect-elements)
+[Convert text to link with folder and alias](#Convert-text-to-link-with-folder-and-alias)
+[Create new markdown file and embed into active drawing](#Create-new-markdown-file-and-embed-into-active-drawing)
+[Darken background color](#Darken-background-color)
 [Dimensions](#Dimensions)
-[Elbow connectors](#Elbow connectors)
-[Expand rectangles horizontally keep text centered](#Expand rectangles horizontally keep text centered)
-[Expand rectangles horizontally](#Expand rectangles horizontally)
-[Expand rectangles vertically keep text centered](#Expand rectangles vertically keep text centered)
-[Expand rectangles vertically](#Expand rectangles vertically)
-[Fixed spacing](#Fixed spacing)
-[Fixed vertical distance](#Fixed vertical distance)
-[Font Family](#Font Family)
+[Elbow connectors](#Elbow-connectors)
+[Expand rectangles horizontally keep text centered](#Expand-rectangles-horizontally-keep-text-centered)
+[Expand rectangles horizontally](#Expand-rectangles-horizontally)
+[Expand rectangles vertically keep text centered](#Expand-rectangles-vertically-keep-text-centered)
+[Expand rectangles vertically](#Expand-rectangles-vertically)
+[Fixed spacing](#Fixed-spacing)
+[Fixed-vertical distance](#Fixed-vertical-distance)
+[Font Family](#Font-Family)
 [Grid](#Grid)
-[Lighten background color](#Lighten background color)
-[Modify background color opacity](#Modify background color opacity)
-[Modify stroke width of selected elements](#Modify stroke width of selected elements)
-[OCR - Optical Character Recognition](#OCR - Optical Character Recognition)
-[Reverse arrows](#Reverse arrows)
-[Set Link Alias](#Set Link Alias)
-[Split text by lines](#Split text by lines)
-[Text Align](#Text Align)
-[Transfer TextElements to Excalidraw markdown metadata](#Transfer TextElements to Excalidraw markdown metadata)
-[Zoom to Fit Selected Elements](#Zoom to Fit Selected Elements)
+[Lighten background color](#Lighten-background-color)
+[Modify background color opacity](#Modify-background-color-opacity)
+[Modify stroke width of selected elements](#Modify-stroke-width-of-selected-elements)
+[OCR - Optical Character Recognition](#OCR)
+[Reverse arrows](#Reverse-arrows)
+[Set Link Alias](#Set-Link-Alias)
+[Split text by lines](#Split-text-by-lines)
+[Text Align](#Text-Align)
+[Transfer TextElements to Excalidraw markdown metadata](#Transfer-TextElements-to-Excalidraw-markdown-metadata)
+[Zoom to Fit Selected Elements](#Zoom-to-Fit-Selected-Elements)
 
+<a name="Box-Selected-Elements"/>
 ## Box Selected Elements
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Box%20Selected%20Elements.md)
 
@@ -48,6 +48,7 @@ Open the script you are interested in and save it to your Obsidian Vault includi
 This script will add an encapsulating box around the currently selected elements in Excalidraw.
 
 
+<a name="Bullet-Point"/>
 ## Bullet Point
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Bullet%20Point.md)
 
@@ -56,6 +57,7 @@ This script will add an encapsulating box around the currently selected elements
 This script will add a small circle to the top left of each text element in the selection and add the text and the "bullet point" into a group.
 
 
+<a name="Connect-elements"/>
 ## Connect elements
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Connect%20elements.md)
 
@@ -64,6 +66,7 @@ This script will add a small circle to the top left of each text element in the 
 This script will connect two objects with an arrow. If either of the objects are a set of grouped elements (e.g. a text element grouped with an encapsulating rectangle), the script will identify these groups, and connect the arrow to the largest object in the group (assuming you want to connect the arrow to the box around the text element).
 
 
+<a name="Convert-text-to-link-with-folder-and-alias"/>
 ## Convert text to link with folder and alias
 **Author:** original text]]` / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Convert%20text%20to%20link%20with%20folder%20and%20alias.md)
 
@@ -72,6 +75,7 @@ This script will connect two objects with an arrow. If either of the objects are
 Converts text elements to links pointing to a file in a selected folder and with the alias set as the original text. The script will prompt the user to select an existing folder from the vault.
 [@zsviczian](https://github.com/zsviczian)|
 
+<a name="Create-new-markdown-file-and-embed-into-active-drawing"/>
 ## Create new markdown file and embed into active drawing
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Create%20new%20markdown%20file%20and%20embed%20into%20active%20drawing.md)
 
@@ -80,6 +84,7 @@ Converts text elements to links pointing to a file in a selected folder and with
 The script will prompt you for a filename, then create a new markdown document with the file name provided, open the new markdown document in an adjacent pane, and embed the markdown document into the active Excalidraw drawing.
 
 
+<a name="Darken-background-color"/>
 ## Darken background color
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Darken%20background%20color.md)
 
@@ -88,6 +93,7 @@ The script will prompt you for a filename, then create a new markdown document w
 This script darkens the background color of the selected element by 2% at a time. You can use this script several times until you are satisfied. It is recommended to set a shortcut key for this script so that you can quickly try to DARKEN and LIGHTEN the color effect. In contrast to the `Modify background color opacity` script, the advantage is that the background color of the element is not affected by the canvas color, and the color value does not appear in a strange rgba() form.
 
 
+<a name="Dimensions"/>
 ## Dimensions
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Dimensions.md)
 
@@ -96,6 +102,7 @@ This script darkens the background color of the selected element by 2% at a time
 Currently there is no way to specify the exact location and size of objects in Excalidraw. You can bridge this gap with the following simple script.
 
 
+<a name="Elbow-connectors"/>
 ## Elbow connectors
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Elbow%20connectors.md)
 
@@ -104,6 +111,7 @@ Currently there is no way to specify the exact location and size of objects in E
 This script converts the selected connectors to elbows.
 
 
+<a name="Expand-rectangles-horizontally-keep-text-centered"/>
 ## Expand rectangles horizontally keep text centered
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Expand%20rectangles%20horizontally%20keep%20text20%centered.md)
 
@@ -112,6 +120,7 @@ This script converts the selected connectors to elbows.
 This script expands the width of the selected rectangles until they are all the same width and keep the text centered.
 
 
+<a name="Expand-rectangles-horizontally"/>
 ## Expand rectangles horizontally
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Expand%20rectangles%20horizontally.md)
 
@@ -120,6 +129,7 @@ This script expands the width of the selected rectangles until they are all the 
 This script expands the width of the selected rectangles until they are all the same width.
 
 
+<a name="Expand-rectangles-vertically-keep-text-centered"/>
 ## Expand rectangles vertically keep text centered
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Expand%20rectangles%20vertically%20keep%20text%20centered.md)
 
@@ -128,6 +138,7 @@ This script expands the width of the selected rectangles until they are all the 
 This script expands the height of the selected rectangles until they are all the same height and keep the text centered.
 
 
+<a name="Expand-rectangles-vertically"/>
 ## Expand rectangles vertically
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Expand%20rectangles%20vertically.md)
 
@@ -136,6 +147,7 @@ This script expands the height of the selected rectangles until they are all the
 This script expands the height of the selected rectangles until they are all the same height.
 
 
+<a name="Fixed-spacing"/>
 ## Fixed spacing
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Fixed%20spacing.md)
 
@@ -144,6 +156,7 @@ This script expands the height of the selected rectangles until they are all the
 The script arranges the selected elements horizontally with a fixed spacing. When we create an architecture diagram or mind map, we often need to arrange a large number of elements in a fixed spacing. `Fixed spacing` and `Fixed vertical Distance` scripts can save us a lot of time.
 
 
+<a name="Fixed-vertical-distance"/>
 ## Fixed vertical distance
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Fixed%20vertical%20distance.md)
 
@@ -152,6 +165,7 @@ The script arranges the selected elements horizontally with a fixed spacing. Whe
 The script arranges the selected elements vertically with a fixed spacing. When we create an architecture diagram or mind map, we often need to arrange a large number of elements in a fixed spacing. `Fixed spacing` and `Fixed vertical Distance` scripts can save us a lot of time.
 
 
+<a name="Font-Family"/>
 ## Font Family
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Font%20Family.md)
 
@@ -160,6 +174,7 @@ The script arranges the selected elements vertically with a fixed spacing. When 
 Sets font family of the text block (Virgil, Helvetica, Cascadia). Useful if you want to set a keyboard shortcut for selecting font family.
 
 
+<a name="Grid"/>
 ## Grid
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Grid.md)
 
@@ -168,6 +183,7 @@ Sets font family of the text block (Virgil, Helvetica, Cascadia). Useful if you 
 The default grid size in Excalidraw is 20. Currently there is no way to change the grid size via the user interface. This script offers a way to bridge this gap.
 
 
+<a name="Lighten-background-color"/>
 ## Lighten background color
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Lighten%20background%20color.md)
 
@@ -176,6 +192,7 @@ The default grid size in Excalidraw is 20. Currently there is no way to change t
 This script lightens the background color of the selected element by 2% at a time. You can use this script several times until you are satisfied. It is recommended to set a shortcut key for this script so that you can quickly try to DARKEN and LIGHTEN the color effect.In contrast to the `Modify background color opacity` script, the advantage is that the background color of the element is not affected by the canvas color, and the color value does not appear in a strange rgba() form.
 
 
+<a name="Modify-background-color-opacity"/>
 ## Modify background color opacity
 **Author:** [@1-2-3](https://github.com/1-2-3) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Modify%20background%20color%20opacity.md)
 
@@ -184,6 +201,7 @@ This script lightens the background color of the selected element by 2% at a tim
 This script changes the opacity of the background color of the selected boxes. The default background color in Excalidraw is so dark that the text is hard to read. You can lighten the color a bit by setting transparency. And you can tweak the transparency over and over again until you're happy with it. Although excalidraw has the opacity option in its native property Settings, it also changes the transparency of the border. Use this script to change only the opacity of the background color without affecting the border.
 
 
+<a name="Modify-stroke-width-of-selected-elements"/>
 ## Modify stroke width of selected elements
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Modify%20stroke%20width%20of%20selected%20elements.md)
 
@@ -192,6 +210,7 @@ This script changes the opacity of the background color of the selected boxes. T
 This script will set the stroke width of selected elements. This is helpful, for example, when you scale freedraw sketches and want to reduce or increase their line width.
 
 
+<a name="OCR"/>
 ## OCR - Optical Character Recognition
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/OCR%20-%20Optical%20Character%20Recognition.md)
 
@@ -200,6 +219,7 @@ This script will set the stroke width of selected elements. This is helpful, for
 The script will  1) send the selected image file to [taskbone.com](https://taskbone.com) to exctract the text from the image, and 2) will add the text to your drawing as a text element.
 
 
+<a name="Reverse-arrows"/>
 ## Reverse arrows
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Reverse%20arrows.md)
 
@@ -208,6 +228,7 @@ The script will  1) send the selected image file to [taskbone.com](https://taskb
 Reverse the direction of **arrows** within the scope of selected elements.
 
 
+<a name="Set-Link-Alias"/>
 ## Set Link Alias
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Set20%Link20%Alias.md)
 
@@ -216,6 +237,7 @@ Reverse the direction of **arrows** within the scope of selected elements.
 Iterates all of the links in the selected TextElements and prompts the user to set or modify the alias for each link found.
 
 
+<a name="Split-text-by-lines"/>
 ## Split text by lines
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Split%20text%20by%20lines.md)
 
@@ -224,6 +246,7 @@ Iterates all of the links in the selected TextElements and prompts the user to s
 Split lines of text into separate text elements for easier reorganization
 
 
+<a name="Text-Align"/>
 ## Text Align
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Text%20Align.md)
 
@@ -232,6 +255,7 @@ Split lines of text into separate text elements for easier reorganization
 Sets text alignment of text block (cetner, right, left). Useful if you want to set a keyboard shortcut for selecting text alignment.
 
 
+<a name="Transfer-TextElements-to-Excalidraw-markdown-metadata"/>
 ## Transfer TextElements to Excalidraw markdown metadata
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Transfer%20TextElements%20to%20Excalidraw%20markdown%20metadata.md)
 
@@ -240,6 +264,7 @@ Sets text alignment of text block (cetner, right, left). Useful if you want to s
 The script will delete the selected text elements from the canvas and will copy the text from these text elements into the Excalidraw markdown file as metadata. This means, that the text will no longer be visible in the drawing, however you will be able to search for the text in Obsidian and find the drawing containing this image.
 
 
+<a name="Zoom-to-Fit-Selected-Elements"/>
 ## Zoom to Fit Selected Elements
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Zoom%20to%20Fit%20Selected%20Elements.md)
 
