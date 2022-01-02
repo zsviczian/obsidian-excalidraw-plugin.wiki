@@ -39,6 +39,7 @@ Open the script you are interested in and save it to your Obsidian Vault includi
 - [Transfer TextElements to Excalidraw markdown metadata](#Transfer-TextElements-to-Excalidraw-markdown-metadata)
 - [Zoom to Fit Selected Elements](#Zoom-to-Fit-Selected-Elements)
 
+
 <a name="Box-Selected-Elements"/>
 ## Box Selected Elements
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Box%20Selected%20Elements.md)
