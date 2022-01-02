@@ -43,6 +43,8 @@ Open the script you are interested in and save it to your Obsidian Vault includi
 <a name="Box-Selected-Elements"/>
 
 ## Box Selected Elements
+<a href="https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Box%20Selected%20Elements.md" target="_blank">install script</a>
+
 **Author:** [@zsviczian](https://github.com/zsviczian) / **Download:** [link to script](https://github.com/zsviczian/obsidian-excalidraw-plugin/blob/master/ea-scripts/Box%20Selected%20Elements.md)
 
 ![](https://raw.githubusercontent.com/zsviczian/obsidian-excalidraw-plugin/master/images/scripts-box-elements.jpg)
