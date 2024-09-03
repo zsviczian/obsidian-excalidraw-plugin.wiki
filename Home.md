@@ -22,7 +22,7 @@ We look forward to collaborating with you and enhancing the Excalidraw Plugin ex
 
 - **[Contributor Guidelines](Contributor-Guidelines)**: Read our guidelines for contributing to ensure a smooth process.
 - **[Wiki Home](#)**: Return to the main page of the wiki.
-- **[Contact Us](#)**: Reach out if you have any questions or need assistance.
+- **[Contact Me](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues)**: Reach out if you have any questions or need assistance.
 
 Thank you for your interest in contributing!
 
