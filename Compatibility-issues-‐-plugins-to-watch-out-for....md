@@ -1,0 +1,14 @@
+Here's a list of plugins that have caused performance issues or other problems when used in conjunction with Excalidraw:
+- [Typing Transformer](https://github.com/aptend/typing-transformer-obsidian): text in embedded markdown files is blurred. [#1990](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1990)
+- [Columns](https://github.com/tnichols217/obsidian-columns): Excalidraw drawings do not render in markdown. [#1896](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1896)
+- [Templater](https://github.com/SilentVoid13/Templater)
+  - Templater scripts only work on markdown files not on Excalidraw files [#1512](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1512)
+    - But Templater scripts do work inside markdown embeddables inside Excalidraw
+    - You can create ExcalidrawAutomate scripts for automating Excalidraw operations
+  - Syntax highlighting results in very slow markdown file editing for back-of-the-drawing markdown notes on the back of large canvases. Turning off Templater Syntax Highlighting in plugin settings improves performance
+- [Make.md](https://github.com/Make-md/makemd): Excalidraw + Make.md plugin breaks Obsidian Quick Switcher function to create and switch to files clicked on quick switcher view [#1498](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1498)
+- [Obsidian Link Opener](https://github.com/zorazrr/obsidian-link-opener): More tools dropdown does not work in Excalidraw [#1402](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1402)
+- [Metadata Menu](https://github.com/mdelobelle/metadatamenu): Performance impact across Obsidian if Metadata Menu and Excalidraw are both enabled. There is more information on this issue [here](https://github.com/mdelobelle/metadatamenu/issues/660) [#1744](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/1744)
+- [Minimal Theme](https://github.com/kepano/obsidian-minimal)
+  - Text in Excalidraw menus not readable, buttons are black. You can turn on Dynamic Styling in Excalidraw plugin settings under Appearance and Behavior > Theme and Styling which will override Minimal Theme's styling for Excalidraw.
+  - Performance impact, when Excalidraw and Minimal Theme are both installed Obsidian becomes laggier. 
