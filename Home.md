@@ -14,7 +14,7 @@ If you’re interested in contributing to the wiki, please follow these steps:
 2. **Identify Areas for Improvement**: If you find areas that could be improved or additional content that would be helpful, let us know!
 3. **Open a Collaboration Request**: To request contributor access, please open a collaboration request issue using the template below.
 
-[Open a Collaboration Request](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/new?assignees=&labels=collaboration-request&template=collaboration-request.yml&title=%5BContribution%5D%20)
+[Open a Collaboration Request](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/new?assignees=&labels=collaboration-request&projects=&template=Contribution.yml&title=%5BContribution%5D+Request+to+Contribute+to+Wiki)
 
 We look forward to collaborating with you and enhancing the Excalidraw Plugin experience for all Obsidian users!
 
