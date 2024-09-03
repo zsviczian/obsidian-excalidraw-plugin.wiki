@@ -44,4 +44,6 @@ Excalidraw is primarily designed as a desktop illustration tool. While it can ha
 
 Additionally, I suggest exploring handwriting recognition tools. I've had good experiences with Apple Scribble and a similar feature on my Samsung S23 Ultra. Besides improving performance, handwriting recognition makes text in your drawings searchable. You might also want to try the "Scribble Helper" script available in the Excalidraw script store for enhanced handwriting support.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BvYkOaly-QM" frameborder="0" allowfullscreen></iframe>
+<a href="https://youtu.be/BvYkOaly-QM">
+  <img src="https://i.ytimg.com/vi/BvYkOaly-QM/maxresdefault.jpg" alt="Scribble Helper Video" width="500"/>
+</a>
