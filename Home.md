@@ -1,1 +1,1 @@
-[Click here to open the Excalidraw-Obsidian Wiki](https://excalidraw-obsidian.online/Hobbies/Excalidraw+Blog/WIKI/Welcome+to+the+WIKI)
+[Click here to open the Excalidraw-Obsidian Wiki](https://excalidraw-obsidian.online/wiki/welcome)
